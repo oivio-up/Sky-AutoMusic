@@ -23,7 +23,7 @@ pip install PySide6 pyautogui keyboard psutil pywin32
 ```
 
 ## 使用方法
-1. 将乐谱TXT 格式放入 `Sheet Music` 文件夹。
+1. 将乐谱（TXT 格式，内容为 JSON）放入 `Sheet Music` 文件夹。
 2. 运行程序：
    ```bash
    python play_music_main.py
@@ -38,7 +38,7 @@ pip install PySide6 pyautogui keyboard psutil pywin32
 ## 配置与数据文件
 - `config.json`：保存窗口位置、壁纸与链接等
 - `favorites.json`：收藏曲谱列表
-- `Sheet Music/`：放置乐谱 TXT 文件
+- `Sheet Music/`：放置乐谱 TXT 文件（内容为 JSON）
 - `wallpaper/`：壁纸目录（用于介绍页背景）
 
 ## 壁纸与介绍页
@@ -50,7 +50,7 @@ pip install PySide6 pyautogui keyboard psutil pywin32
 - 乐谱为 TXT 文件。
 
 ## 许可证
-本项目采用非商业许可，允许修改与再发布，但禁止商业用途。详见 `LICENSE`。
+本项目采用自定义非商业许可（允许修改与再发布，允许广告/赞助，但禁止商业用途）。详见 `LICENSE`。
 
 ## 免责声明
 本工具仅供个人学习与娱乐，请勿用于破坏游戏公平性。
